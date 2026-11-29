@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# SSH keys
+terraform-key
+terraform-key.*
+*.pem
+id_rsa
+id_ed25519
+
+# AWS credentials
+.aws/
+credentials
+
+# Sensitive Terraform variables
+*.tfvars
+!*.tfvars.example
+
+# IDE
+.vscode/
