@@ -114,7 +114,7 @@ If the plan shows unexpected resource replacements or deletions, investigate bef
 
 ## Error Screenshot
 
-![Terraform Duplicate Resource Error](screenshots/errors/screenshot (207).png)
+![Terraform Duplicate Resource Error](screenshots/errors/screenshot(207).png)
 
 ---
 
