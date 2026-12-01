@@ -43,18 +43,19 @@ resource aws_security_group my_security_gp {
 
 }  
 
-resource "aws_instance" "server" {
+resource "aws_instance" "my_instance" {
     key_name = aws_key_pair.my_key.key_name
     security_groups = [aws_security_group.my_security_gp.name]
-    instance_type = "t2.micro"
-    ami = "ami-02fffd5f990bcc920"
+    instance_type = var.ec2_instance_type
+    ami = var.ec2_ami_id
+    
     root_block_device {
       volume_size = 8
       volume_type = "gp3"
     }
   
      tags = {
-       name = "tf-server"
+       Name = "tf-server"
      }
 }
 
