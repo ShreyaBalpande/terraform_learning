@@ -72,9 +72,6 @@ Terraform v1.x.x
 on windows_amd64
 ```
 
-> 📸 *Add a screenshot of this output in the `screenshots` folder and link it here:*
-> `![Terraform version](../screenshots/terraform-version.png)`
-
 ---
 
 ## Step 3: Install VS Code and the Terraform Extension
@@ -169,8 +166,6 @@ Removes everything Terraform created. Type `yes` when asked.
 ```powershell
 terraform destroy
 ```
-
-> 📸 *Add screenshots of `init`, `plan`, and `apply` output to the `screenshots` folder.*
 
 ---
 
